@@ -9,6 +9,9 @@ Usage:
     python convert_to_asm.py <input_file> [--vendor VENDOR] [--output OUTPUT]
 """
 
+import utils.http_session
+import utils.transport
+import utils.session
 import json
 import sys
 import re
